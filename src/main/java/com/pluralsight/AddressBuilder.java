@@ -41,7 +41,7 @@ public class AddressBuilder {
         //print the results
         String billingAddress = addBuildBill(streetBill,cityBill,stateBill,zipBill);
         String shippingAddress = addBuildShip(streetShip,cityShip,stateShip,zipShip);
-        System.out.printf("Full Name: %s\nBilling Address:\n%s\nShipping Address:\n%s",fullName,billingAddress,shippingAddress);
+        System.out.printf("\nFull Name: %s\n\nBilling Address:\n%s\n\nShipping Address:\n%s",fullName,billingAddress,shippingAddress);
 
 
     }
